@@ -2,7 +2,7 @@ import logging
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQueryHandler, ContextTypes, filters
 
-BOT_TOKEN = 9207258531:AAFPJyC5HRd2WRmJsmAHAABNkVpN2uLdUMI
+BOT_TOKEN = "9207258531:AAFPJyC5HRd2WRmJsmAHAABNkVpN2uLdUMI"
 CHANNEL_USERNAME = "@BIJOYMODS"
 CHANNEL_LINK = "https://t.me/BIJOYMODS"
 ADMIN_ID = 8871681180
